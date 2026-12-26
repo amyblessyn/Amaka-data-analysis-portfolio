@@ -1,65 +1,136 @@
-## 👋 About Me
- I am a Data Analyst with hands-on experience using Excel, Power BI, SQL, and Python for data analysis and reporting. I am currently expanding my skills in Tableau to build interactive dashboards and visual storytelling solutions. I am seeking entry to mid-level data analyst roles where I can contribute analytical insights and grow professionally.
 
-## 🛠 Technical Skills
-- **Programming & Analysis:** Python (Pandas, NumPy)
-- **Databases:** SQL (Data querying, joins, aggregations)
-- **Data Analysis:** Data cleaning, EDA, trend analysis
-- **Visualization:** Excel (Charts, Pivot Tables), Tableau (Learning)
-- **Tools:** Git, GitHub, Jupyter Notebook
+# Amaka Blessing Ejibendu | Data Analysis & Business Intelligence Portfolio
 
-## 📊 Projects
-### 1. Rita Sale Entreprise (Sales Performance Analysis)
-**Tools:** Python, Pandas, Excel  
-- Cleaned and analyzed sales datasets to identify revenue trends  
-- Evaluated product and regional performance  
-- Delivered insights using visual summaries and reports  
-[RITA SALES REPORT - AMAKA EJIBENDU.xlsx](https://github.com/user-attachments/files/24471770/RITA.SALES.REPORT.-.AMAKA.EJIBENDU.xlsx)
+![Data Analysis](https://img.shields.io/badge/Data-Analysis-0078D4)
+![Excel](https://img.shields.io/badge/Microsoft-Excel-217346)
+![SQL](https://img.shields.io/badge/Database-SQL-orange)
+![Python](https://img.shields.io/badge/Programming-Python-blue)
+![Power BI](https://img.shields.io/badge/Business_Intelligence-Power_BI-F2C811)
 
----
-# Sales Performance Dashboard – GGC Limited
-## Project Overview
-This project presents an interactive sales performance dashboard developed
-to analyze revenue trends, shipping modes, and customer segments for GGC Limited.
-The dashboard provides management with a clear overview of business performance
-and supports data-driven decision-making.
-## Data Description
-The dataset contains historical sales data including:
-- Sales amounts
-- Order dates
-- Shipping modes
-- Customer segments
-## Tools Used
-- Microsoft Excel (Pivot Tables, Charts, Dashboard Design)
-## Key Insights
-- Identified year-over-year sales performance trends
-- Analyzed sales distribution across shipping modes
-- Observed a declining monthly sales trend requiring business attention
-- Determined top-performing customer segments
-## Business Value
-The dashboard enables stakeholders to monitor sales performance, identify
-key revenue drivers, and make informed decisions regarding logistics, marketing,
-and customer strategy.
-![dashboard 2](https://github.com/user-attachments/assets/9a040755-7286-40c0-ae9b-86394019839b)
+## About Me
+
+I am Amaka Blessing Ejibendu, a multidisciplinary technology professional with a background in Data Analysis, Business Intelligence, AI Prompt Engineering, Workflow Automation, UI/UX Design and ICT Education.
+
+I am passionate about transforming complex datasets into meaningful insights, developing practical analytical solutions and supporting informed business decisions.
+
+My portfolio demonstrates hands-on analytical experience through business-focused projects, interactive dashboards, data transformation, performance monitoring and documented recommendations.
 
 ---
 
-### 3. Excel Business Dashboard
-**Tools:** Microsoft Excel  
-- Built dynamic dashboards using Pivot Tables and charts  
-- Automated insights for business reporting  
-- Improved data accessibility for decision-making
-- ![dashboard](https://github.com/user-attachments/assets/5724271d-b656-4fdf-bea7-f698d608d23a)
+## Technical Skills
+
+| Area | Skills and Tools |
+|---|---|
+| Spreadsheet Analysis | Microsoft Excel, Google Sheets, PivotTables, Advanced Formulas |
+| Database Analysis | SQL, Data Querying, Joins, Aggregations |
+| Programming | Python, Pandas, NumPy |
+| Business Intelligence | Power BI, Interactive Dashboards, KPI Reporting |
+| Data Preparation | Data Cleaning, Transformation and Validation |
+| Data Visualization | Excel Charts, Power BI, Tableau (Learning) |
+| AI and Automation | Prompt Engineering, Generative AI, Workflow Automation |
+| Version Control | Git, GitHub |
 
 ---
-### 4. Tableau Dashboard (In Progress)
-**Tools:** Tableau  
-- Developing interactive dashboards to visualize key metrics  
-- Applying best practices in data visualization and storytelling  
 
-## 📫 Contact
-- **Email:** amaka.ejibendu@gmil.com 
-- **LinkedIn:**[ https://linkedin.com/in/yourprofile  ](https://www.linkedin.com/in/amaka-ejibendu-86600267/)
-- **GitHub:** [https://github.com/amyblessyn]
-- ![Uploading dashboard.JPG…]()
+## Featured Project
 
+### 01 — Rita Sales Enterprise | Sales Performance Analysis
+
+An interactive Excel-based business intelligence project analysing 113,036 historical sales records.
+
+![Rita Sales Dashboard](01-rita-sales-analysis/screenshots/05-enhanced-sales-dashboard.png)
+
+### Verified Analytical Results
+
+| KPI | Result |
+|---|---:|
+| Records analysed | 113,036 |
+| Total units sold | 1,345,316 |
+| Total revenue | $95,176,318 |
+| Total cost | $53,049,908 |
+| Gross profit | $42,126,410 |
+| Gross profit margin | 44.26% |
+
+### Project Highlights
+
+- Data preparation and quality assessment
+- Customer demographic analysis
+- Product profitability analysis
+- Seasonal and historical sales analysis
+- Five dynamic KPI cards
+- Interactive PivotCharts and slicers
+- Date timeline filtering
+- Calculation reconciliation
+- Business recommendations
+- Documented testing and limitations
+
+**Tools:** Microsoft Excel, PivotTables, PivotCharts, Advanced Excel Formulas.
+
+[Explore the complete project](01-rita-sales-analysis/)
+
+---
+
+## Portfolio Projects
+
+| Project | Technology | Status |
+|---|---|---|
+| [01 — Rita Sales Performance Analysis](01-rita-sales-analysis/) | Excel | Completed |
+| 02 — Retail Sales and Customer Analysis | SQL | Planned |
+| 03 — Business Performance Dashboard | Power BI | Planned |
+| 04 — Customer Behaviour Analysis | Python, Pandas | Planned |
+
+---
+
+## My Analytical Approach
+
+1. Define the business problem.
+2. Understand and assess the source dataset.
+3. Clean and transform data.
+4. Perform exploratory data analysis.
+5. Calculate relevant business performance indicators.
+6. Develop meaningful visualizations.
+7. Validate analytical results.
+8. Communicate findings and recommendations.
+9. Document limitations and methodology.
+
+---
+
+## Related Professional Portfolio
+
+### AI Engineering and Workflow Automation
+
+My AI Engineering portfolio contains five practical projects addressing seven operational challenges in the restaurant and catering sector:
+
+- Inventory Management and Menu Costing
+- MarketPulse AI
+- WhatsApp AI Chatbot
+- AI Complaint and Service Recovery CRM
+- SmartCater AI
+
+[Explore my AI Engineering portfolio](https://github.com/amyblessyn/Amaka-ai-engineering-portfolio)
+
+---
+
+## Professional Interests
+
+- Data Analysis
+- Business Intelligence
+- Data Visualization
+- Business Performance Analytics
+- AI Prompt Engineering
+- Workflow Automation
+- UI/UX Design
+- Data-Driven Decision-Making
+
+---
+
+## Connect With Me
+
+I am open to remote opportunities, freelance projects and professional collaborations in Data Analysis, Business Intelligence, AI Engineering, Automation and UI/UX Design.
+
+- [Professional GitHub Profile](https://github.com/amyblessyn)
+- [Professional Portfolio Website](https://amyblessyn.github.io/Amaka-ai-engineering-portfolio/)
+
+---
+
+**Portfolio Author:** Amaka Blessing Ejibendu
