@@ -1,136 +1,138 @@
 
-# Amaka Blessing Ejibendu | Data Analysis & Business Intelligence Portfolio
+# Amaka Blessing Ejibendu — Data Analysis Portfolio
 
-![Data Analysis](https://img.shields.io/badge/Data-Analysis-0078D4)
 ![Excel](https://img.shields.io/badge/Microsoft-Excel-217346)
-![SQL](https://img.shields.io/badge/Database-SQL-orange)
-![Python](https://img.shields.io/badge/Programming-Python-blue)
-![Power BI](https://img.shields.io/badge/Business_Intelligence-Power_BI-F2C811)
+![MySQL](https://img.shields.io/badge/Database-MySQL-00758F)
+![Data Analytics](https://img.shields.io/badge/Data-Analytics-blue)
+![Business Intelligence](https://img.shields.io/badge/Business-Intelligence-orange)
+![Open to Work](https://img.shields.io/badge/Open%20to-Remote%20Opportunities-brightgreen)
 
 ## About Me
 
-I am Amaka Blessing Ejibendu, a multidisciplinary technology professional with a background in Data Analysis, Business Intelligence, AI Prompt Engineering, Workflow Automation, UI/UX Design and ICT Education.
+I am Amaka Blessing Ejibendu, a multidisciplinary technology professional specialising in Data Analysis, AI Prompt Engineering, Workflow Automation and UI/UX Design.
 
-I am passionate about transforming complex datasets into meaningful insights, developing practical analytical solutions and supporting informed business decisions.
+I am passionate about transforming raw data into meaningful insights, developing intelligent business solutions and designing user-centred digital experiences.
 
-My portfolio demonstrates hands-on analytical experience through business-focused projects, interactive dashboards, data transformation, performance monitoring and documented recommendations.
-
----
+This portfolio showcases practical projects demonstrating my ability to solve business problems through data analysis, database management and business intelligence.
 
 ## Technical Skills
 
-| Area | Skills and Tools |
-|---|---|
-| Spreadsheet Analysis | Microsoft Excel, Google Sheets, PivotTables, Advanced Formulas |
-| Database Analysis | SQL, Data Querying, Joins, Aggregations |
-| Programming | Python, Pandas, NumPy |
-| Business Intelligence | Power BI, Interactive Dashboards, KPI Reporting |
-| Data Preparation | Data Cleaning, Transformation and Validation |
-| Data Visualization | Excel Charts, Power BI, Tableau (Learning) |
-| AI and Automation | Prompt Engineering, Generative AI, Workflow Automation |
-| Version Control | Git, GitHub |
+- Microsoft Excel
+- MySQL and SQL
+- Data Cleaning and Transformation
+- Exploratory Data Analysis
+- Database Design
+- Relational Database Management
+- Data Quality Validation
+- Data Visualisation
+- Interactive Dashboard Development
+- Business Intelligence
+- Analytical Reporting
+- AI and Workflow Automation
 
----
-
-## Featured Project
-
-### 01 — Rita Sales Enterprise | Sales Performance Analysis
-
-An interactive Excel-based business intelligence project analysing 113,036 historical sales records.
-
-![Rita Sales Dashboard](01-rita-sales-analysis/screenshots/05-enhanced-sales-dashboard.png)
-
-### Verified Analytical Results
-
-| KPI | Result |
-|---|---:|
-| Records analysed | 113,036 |
-| Total units sold | 1,345,316 |
-| Total revenue | $95,176,318 |
-| Total cost | $53,049,908 |
-| Gross profit | $42,126,410 |
-| Gross profit margin | 44.26% |
-
-### Project Highlights
-
-- Data preparation and quality assessment
-- Customer demographic analysis
-- Product profitability analysis
-- Seasonal and historical sales analysis
-- Five dynamic KPI cards
-- Interactive PivotCharts and slicers
-- Date timeline filtering
-- Calculation reconciliation
-- Business recommendations
-- Documented testing and limitations
-
-**Tools:** Microsoft Excel, PivotTables, PivotCharts, Advanced Excel Formulas.
-
-[Explore the complete project](01-rita-sales-analysis/)
-
----
-
-## Portfolio Projects
+## Project Portfolio
 
 | Project | Technology | Status |
 |---|---|---|
-| [01 — Rita Sales Performance Analysis](01-rita-sales-analysis/) | Excel | Completed |
-| [02 — RetailIntel SQL](02-sql-retail-analysis/) | MySQL | Completed |
-| 03 — Business Performance Dashboard | Power BI | Planned |
-| 04 — Customer Behaviour Analysis | Python, Pandas | Planned |
+| [01 — Rita Sales Enterprise](01-rita-sales-analysis/) | Microsoft Excel | Completed |
+| [02 — RetailIntel SQL](02-sql-retail-analysis/) | MySQL Workbench | Completed |
+
+---
+
+## 01 — Rita Sales Enterprise
+
+### Retail Sales Performance and Business Intelligence Analysis
+
+An end-to-end analysis of 113,036 historical retail sales records using Microsoft Excel.
+
+### Key Results
+
+| Performance Indicator | Result |
+|---|---:|
+| Records analysed | 113,036 |
+| Units sold | 1,345,316 |
+| Revenue | $95,176,318 |
+| Gross profit | $42,126,410 |
+| Gross profit margin | 44.26% |
+
+### Skills Demonstrated
+
+- Data cleaning and transformation
+- Financial calculations
+- Pivot Tables and Pivot Charts
+- Interactive dashboard development
+- Dynamic KPI cards
+- Slicers and timelines
+- Business recommendations
+
+![Rita Sales Dashboard](01-rita-sales-analysis/screenshots/05-enhanced-sales-dashboard.png)
+
+[View Complete Rita Sales Project](01-rita-sales-analysis/)
+
+---
+
+## 02 — RetailIntel SQL
+
+### Retail Database and Business Performance Analysis
+
+A relational database project developed using MySQL Workbench to simulate retail business operations and extract actionable insights from a synthetic dataset.
+
+### Key Results
+
+| Performance Indicator | Result |
+|---|---:|
+| Customers | 200 |
+| Retail branches | 6 |
+| Products | 30 |
+| Total orders | 1,000 |
+| Completed orders | 850 |
+| Revenue | ₦22,542,760 |
+| Gross profit | ₦8,169,510 |
+| Gross profit margin | 36.24% |
+
+### Skills Demonstrated
+
+- Relational database design
+- Primary and foreign keys
+- SQL joins
+- Common Table Expressions
+- Window functions
+- Aggregate functions
+- Customer segmentation
+- Data quality validation
+- Revenue and profitability analysis
+
+[View Complete RetailIntel SQL Project](02-sql-retail-analysis/)
 
 ---
 
 ## My Analytical Approach
 
-1. Define the business problem.
-2. Understand and assess the source dataset.
-3. Clean and transform data.
-4. Perform exploratory data analysis.
-5. Calculate relevant business performance indicators.
-6. Develop meaningful visualizations.
-7. Validate analytical results.
-8. Communicate findings and recommendations.
-9. Document limitations and methodology.
+1. Understand the business problem.
+2. Collect and assess data.
+3. Clean and transform the dataset.
+4. Validate data quality.
+5. Perform exploratory and statistical analysis.
+6. Develop reports and dashboards.
+7. Interpret findings and recommend business actions.
 
----
+## Other Professional Areas
 
-## Related Professional Portfolio
-
-### AI Engineering and Workflow Automation
-
-My AI Engineering portfolio contains five practical projects addressing seven operational challenges in the restaurant and catering sector:
-
-- Inventory Management and Menu Costing
-- MarketPulse AI
-- WhatsApp AI Chatbot
-- AI Complaint and Service Recovery CRM
-- SmartCater AI
-
-[Explore my AI Engineering portfolio](https://github.com/amyblessyn/Amaka-ai-engineering-portfolio)
-
----
-
-## Professional Interests
-
-- Data Analysis
-- Business Intelligence
-- Data Visualization
-- Business Performance Analytics
 - AI Prompt Engineering
+- Generative AI
+- AI Agents
 - Workflow Automation
+- API Integration
 - UI/UX Design
-- Data-Driven Decision-Making
-
----
 
 ## Connect With Me
 
-I am open to remote opportunities, freelance projects and professional collaborations in Data Analysis, Business Intelligence, AI Engineering, Automation and UI/UX Design.
+**Amaka Blessing Ejibendu**
 
-- [Professional GitHub Profile](https://github.com/amyblessyn)
+Data Analyst | AI Prompt Engineering & Automation Engineer | UI/UX Designer
+
+- [GitHub Profile](https://github.com/amyblessyn)
+- [AI Engineering Portfolio](https://github.com/amyblessyn/Amaka-ai-engineering-portfolio)
 - [Professional Portfolio Website](https://amyblessyn.github.io/Amaka-ai-engineering-portfolio/)
 
----
-
-**Portfolio Author:** Amaka Blessing Ejibendu
+**Open to remote opportunities, freelance projects and professional collaboration.**
