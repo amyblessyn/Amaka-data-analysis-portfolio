@@ -1,231 +1,225 @@
 
-# Rita Sales Enterprise | Sales Performance Analysis
+# Rita Sales Enterprise — Sales Performance Analysis
 
 ![Excel](https://img.shields.io/badge/Microsoft-Excel-217346)
-![Data Analysis](https://img.shields.io/badge/Data-Analysis-0078D4)
+![Data Analysis](https://img.shields.io/badge/Data-Analysis-blue)
 ![Business Intelligence](https://img.shields.io/badge/Business-Intelligence-orange)
-![Status](https://img.shields.io/badge/Status-Completed-success)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
-## Project Author
-
-**Amaka Blessing Ejibendu**
+**Developed by Amaka Blessing Ejibendu**
 
 AI Prompt Engineering & Automation Engineer | Data Analyst | UI/UX Designer
 
 ## Project Overview
 
-Rita Sales Enterprise is an interactive Excel-based sales performance analysis project designed to transform historical sales records into meaningful business intelligence.
+This project demonstrates an end-to-end retail sales analysis using Microsoft Excel to transform historical sales records into actionable business insights through an interactive dashboard.
 
-The project examines revenue, gross profitability, product performance, customer demographics, seasonal trends and purchasing patterns using a training dataset containing 113,036 records.
-
-The original dashboard was subsequently enhanced with dynamic KPI cards, improved analytical labels, gross profit margin calculations, interactive filter verification and documented business recommendations.
-
----
-
-## Final Enhanced Dashboard
-
-![Enhanced Sales Dashboard](screenshots/05-enhanced-sales-dashboard.png)
-
----
+The dataset was obtained from a training exercise and independently enhanced to demonstrate practical data analysis, business intelligence, dashboard development and analytical validation skills.
 
 ## Business Objectives
 
-- Evaluate overall sales revenue and profitability.
-- Identify high-performing product categories and subcategories.
-- Analyse customer demographic contributions to profit.
-- Investigate seasonal and weekday sales patterns.
-- Monitor historical profitability trends.
-- Support data-driven operational and marketing decisions.
-
----
+- Evaluate overall revenue, cost and profitability.
+- Identify the most profitable products and customer segments.
+- Analyse seasonal and annual sales performance.
+- Examine customer demographics and purchasing patterns.
+- Develop an interactive dashboard for business decision-making.
+- Provide data-driven business recommendations.
 
 ## Dataset Overview
 
-| Attribute | Description |
+| Attribute | Details |
 |---|---|
-| Dataset source | Training exercise |
-| Total source records | 113,036 |
+| Sales records | 113,036 |
+| Analysis period | January 2011 – July 2016 |
 | Original data fields | 9 |
-| Reporting period | January 2011 – July 2016 |
+| Transformed data fields | 17 |
 | Product categories | 3 |
 | Product subcategories | 17 |
-| Primary analysis tool | Microsoft Excel |
+| Data source | Training dataset |
+| Analysis tool | Microsoft Excel |
 
-### Original Data Fields
-
-- Date
-- Customer Age
-- Customer Gender
-- Product Category
-- Subcategory
-- Product
-- Order Quantity
-- Unit Cost
-- Unit Price
-
----
-
-## Tools and Technologies
+## Tools and Technical Skills
 
 - Microsoft Excel
-- PivotTables
-- PivotCharts
-- Advanced Excel formulas
-- Data transformation
-- Interactive slicers
-- Date timeline filtering
-- KPI dashboards
+- Data cleaning and transformation
+- Exploratory data analysis
+- Excel formulas and functions
+- Pivot Tables and Pivot Charts
+- Slicers and timelines
+- Dynamic KPI cards
+- Dashboard development
+- Data validation
 - Business intelligence
-- Data quality validation
-
----
+- Analytical storytelling
 
 ## Analytical Workflow
 
 ```mermaid
 flowchart TD
-    A[Original Sales Dataset] --> B[Data Quality Assessment]
-    B --> C[Data Preparation and Transformation]
-    C --> D[Revenue, Cost and Profit Calculations]
-    D --> E[PivotTable Analysis]
+    A[Raw Sales Dataset] --> B[Data Quality Assessment]
+    B --> C[Data Cleaning and Transformation]
+    C --> D[Calculated Fields]
+    D --> E[Pivot Table Analysis]
     E --> F[Interactive Dashboard]
-    F --> G[Filtered KPI Verification]
-    G --> H[Business Insights and Recommendations]
+    F --> G[Dynamic KPI Validation]
+    G --> H[Business Insights]
+    H --> I[Strategic Recommendations]
 ```
-
----
 
 ## Data Preparation and Transformation
 
-The original dataset was prepared for analysis by deriving additional analytical fields:
+The original sales dataset was examined and transformed to support financial, demographic and time-based analysis.
 
-- Day of the week
+Additional calculated fields included:
+
+- Day
 - Month
 - Year
 - Season
-- Customer age group
-- Total cost
-- Total revenue
-- Gross profit
+- Age Group
+- Total Cost
+- Revenue
+- Profit
 
-Customer gender labels were standardized for reporting and visualization.
+Financial calculations:
+
+- Total Cost = Order Quantity × Unit Cost
+- Revenue = Order Quantity × Unit Price
+- Profit = Revenue − Total Cost
+- Profit Margin = Profit ÷ Revenue × 100
+
+### Raw Dataset
+
+![Raw Dataset](screenshots/06-raw-sales-dataset.png)
+
+### Transformed Dataset
 
 ![Data Transformation](screenshots/07-data-transformation-and-calculations.png)
 
-### Core Calculations
+## Interactive Sales Dashboard
 
-| Metric | Calculation |
-|---|---|
-| Total cost | Order quantity × Unit cost |
-| Revenue | Order quantity × Unit price |
-| Gross profit | Revenue − Total cost |
-| Gross profit margin | Gross profit ÷ Revenue × 100 |
+The enhanced dashboard provides an interactive overview of sales performance, profitability, product trends and customer demographics.
 
----
+![Enhanced Sales Dashboard](screenshots/05-enhanced-sales-dashboard.png)
 
-## Verified Business Performance
+## Key Performance Indicators
 
-| Key Performance Indicator | Result |
+| KPI | Result |
 |---|---:|
-| Total sales records | 113,036 |
-| Total units sold | 1,345,316 |
-| Total cost | $53,049,908 |
-| Total revenue | $95,176,318 |
-| Total gross profit | $42,126,410 |
-| Gross profit margin | 44.26% |
+| Total Units Sold | 1,345,316 |
+| Total Cost | $53,049,908 |
+| Total Revenue | $95,176,318 |
+| Total Gross Profit | $42,126,410 |
+| Gross Profit Margin | 44.26% |
 
-The aggregate revenue, cost and gross profit results were independently recalculated from the original source data and reconciled against the workbook's PivotTable totals.
-
----
+Currency symbols are retained as presented in the original training dataset.
 
 ## Product Category Performance
 
-| Product Category | Revenue | Gross Profit |
+| Category | Revenue | Gross Profit |
 |---|---:|---:|
 | Bikes | $69,208,196 | $27,945,338 |
 | Accessories | $16,712,646 | $10,457,031 |
 | Clothing | $9,255,476 | $3,724,041 |
-| **Total** | **$95,176,318** | **$42,126,410** |
 
-Bikes contributed approximately 66.34% of overall gross profit, making them the leading category by profitability.
+## Key Business Findings
 
----
-
-## Key Analytical Findings
-
-| Analysis Area | Finding |
+| Performance Indicator | Finding |
 |---|---|
 | Most profitable product category | Bikes |
-| Most profitable subcategory | Road Bikes — $14,172,643 |
-| Highest recorded annual gross profit | 2015 — $9,909,624 |
-| Most profitable season | Spring — $11,713,649 |
-| Most profitable weekday | Saturday — $6,216,412 |
-| Leading customer age group | Adults — $19,451,060 |
+| Most profitable subcategory | Road Bikes |
+| Road Bikes gross profit | $14,172,643 |
+| Highest recorded annual profit | 2015 |
+| Highest annual gross profit | $9,909,624 |
+| Most profitable season | Spring |
+| Spring gross profit | $11,713,649 |
+| Most profitable day | Saturday |
+| Saturday gross profit | $6,216,412 |
+| Most profitable age group | Adults |
+| Adult customer gross profit | $19,451,060 |
 
-Seasonal and weekday results represent aggregate historical profitability rather than normalized demand rates.
+Bikes contributed approximately 66.34% of total gross profit, making the category a significant driver of overall profitability.
 
----
+## Pivot Table Analysis
 
-## Dashboard Features
+Pivot Tables were used to aggregate, compare and analyse business performance across products, customer demographics and time periods.
 
-### Dynamic KPI Cards
+![Pivot Table Analysis](screenshots/08-pivot-table-analysis.png)
 
-The enhanced dashboard contains five linked performance indicators:
+## Dynamic KPI Development
 
-1. Units Sold
+The original dashboard was enhanced by connecting KPI cards to Pivot Table calculations.
+
+The five dynamic performance indicators are:
+
+1. Total Units Sold
 2. Total Cost
 3. Total Revenue
-4. Gross Profit
+4. Total Gross Profit
 5. Gross Profit Margin
 
-Excel helper formulas connect the KPI cards to their respective PivotTable results, allowing the displayed figures to change when associated filters are applied.
+The KPI cards respond to dashboard filtering, allowing users to evaluate selected periods and seasonal performance.
 
 ![Dynamic KPI Formulas](screenshots/09-dynamic-kpi-formulas.png)
 
-### Interactive Filtering
+## Dashboard Testing and Validation
 
-The dashboard supports:
+### Test 1 — Seasonal Filtering
 
-- Season slicers
-- Date timeline filtering
-- Dynamic PivotTable calculations
-- Interactive chart updates
+The Spring season was selected to validate dashboard interactivity and KPI recalculation.
 
----
-
-## Functional Testing and Validation
-
-### Season Filter Test — Spring
-
-Expected reconciled results:
-
-| Metric | Value |
+| KPI | Expected Result |
 |---|---:|
-| Units sold | 355,267 |
-| Total cost | $14,833,155 |
-| Revenue | $26,546,804 |
-| Gross profit | $11,713,649 |
-| Gross profit margin | 44.12% |
+| Units Sold | 355,267 |
+| Total Cost | $14,833,155 |
+| Total Revenue | $26,546,804 |
+| Gross Profit | $11,713,649 |
+| Gross Profit Margin | 44.12% |
 
-![Season Filter Verification](screenshots/02-dynamic-kpi-season-filter-test.png)
+![Season Filter Test](screenshots/02-dynamic-kpi-season-filter-test.png)
 
-### Date Timeline Test — 2015
+### Test 2 — Date Filtering
 
-Expected reconciled results:
+The 2015 period was selected to validate timeline filtering and dynamic KPI updates.
 
-| Metric | Value |
+| KPI | Expected Result |
 |---|---:|
-| Units sold | 289,517 |
-| Total cost | $12,495,428 |
-| Revenue | $22,405,052 |
-| Gross profit | $9,909,624 |
-| Gross profit margin | 44.23% |
+| Units Sold | 289,517 |
+| Total Cost | $12,495,428 |
+| Total Revenue | $22,405,052 |
+| Gross Profit | $9,909,624 |
+| Gross Profit Margin | 44.23% |
 
-![Date Timeline Verification](screenshots/03-dynamic-kpi-date-filter-test.png)
+![Date Filter Test](screenshots/03-dynamic-kpi-date-filter-test.png)
 
----
+## Data Quality Assessment
 
-## Before and After Enhancement
+The dataset was reviewed to identify missing values, invalid quantities, calculation inconsistencies and potential duplicate records.
+
+| Validation Check | Result |
+|---|---|
+| Total records assessed | 113,036 |
+| Missing values in original fields | None identified |
+| Non-positive order quantities | None identified |
+| Negative unit prices or costs | None identified |
+| Financial calculation consistency | Validated |
+| Identical-looking excess records | 1,178 |
+
+Identical-looking records were retained because the dataset does not provide unique transaction identifiers to establish whether they represent genuine duplicate transactions.
+
+## Business Recommendations
+
+1. Prioritise inventory and marketing investment in high-performing bike products.
+2. Strengthen promotional activities during profitable seasons.
+3. Develop targeted campaigns for adult customers.
+4. Increase marketing and operational readiness during high-performing sales days.
+5. Review lower-performing product categories to identify growth opportunities.
+6. Monitor gross profit margins alongside revenue performance.
+7. Compare equivalent reporting periods when assessing annual growth.
+
+![Business Insights](screenshots/04-business-insights-and-recommendations.png)
+
+## Dashboard Enhancement — Before and After
 
 ### Original Dashboard
 
@@ -235,94 +229,53 @@ Expected reconciled results:
 
 ![Enhanced Dashboard](screenshots/05-enhanced-sales-dashboard.png)
 
-| Original Implementation | Enhanced Implementation |
+| Original Dashboard | Enhanced Dashboard |
 |---|---|
-| Manually entered KPI cards | Dynamically linked KPI cards |
-| Four KPI indicators | Five KPI indicators |
-| Quantity displayed as currency | Correct numeric quantity formatting |
-| No gross profit margin KPI | Dynamic gross profit margin |
-| General chart titles | More precise analytical chart titles |
-| Limited documented recommendations | Dedicated business insights worksheet |
-| Limited testing documentation | Documented filter verification |
-| Basic author attribution | Professional author attribution |
-
----
-
-## Data Quality Assessment
-
-| Validation Check | Result |
-|---|---|
-| Source record count | 113,036 |
-| Missing values in original fields | None identified |
-| Revenue reconciliation | Passed |
-| Total cost reconciliation | Passed |
-| Gross profit reconciliation | Passed |
-| Additional identical-looking records | 1,178 — retained for review |
-
-Identical-looking records were retained because the dataset does not contain unique transaction identifiers that would reliably establish whether they represent genuine duplicate transactions.
-
----
-
-## Business Recommendations
-
-1. Prioritize stock monitoring for high-performing bicycle categories.
-2. Evaluate product profitability alongside sales revenue.
-3. Assess seasonal demand using comparable reporting periods.
-4. Consider aligning staffing and promotional activities with weekend demand.
-5. Develop targeted marketing strategies based on customer demographic insights.
-6. Introduce unique transaction identifiers to improve data quality controls.
-
-![Business Insights](screenshots/04-business-insights-and-recommendations.png)
-
----
+| Manually displayed KPI values | Dynamic KPI cards |
+| Four performance indicators | Five performance indicators |
+| Incorrect currency formatting on quantity | Correct numerical formatting |
+| Limited chart descriptions | Improved chart titles |
+| Limited documented testing | Seasonal and date filter testing |
+| Dashboard-focused reporting | Documented insights and recommendations |
 
 ## Project Limitations
 
-- The project uses a training exercise dataset.
-- The 2016 records end in July and should not be interpreted as complete full-year results.
-- Gross profit excludes operating expenses not supplied in the dataset.
-- Unique customer and transaction identifiers are unavailable.
-- Business recommendations represent analytical suggestions, not measured commercial outcomes.
-- Public redistribution of the complete source dataset remains subject to its original permissions.
+- The dataset was obtained from a training exercise.
+- Unique transaction identifiers were unavailable.
+- The underlying currency denomination was not independently established.
+- The 2016 dataset covers January to July and should not be directly compared with complete reporting years.
+- Historical sales performance does not guarantee future business results.
 
----
+## Project Resources
 
-## My Role and Technical Contributions
-
-My work on this project included:
-
-- Data preparation and transformation.
-- Excel formula implementation.
-- PivotTable and PivotChart development.
-- Interactive dashboard design.
-- Dynamic KPI integration.
-- Data quality assessment.
-- Calculation reconciliation.
-- Dashboard enhancement and functional testing.
-- Business insight interpretation.
-- Professional documentation.
-
----
-
-## Project Files
-
-- [Dashboard folder](dashboards/)
-- [Screenshot documentation](screenshots/)
-
----
-
-## Skills Demonstrated
-
-Data Analysis | Microsoft Excel | Data Cleaning | Data Transformation | Data Visualization | Dashboard Development | Business Intelligence | Analytical Problem-Solving | Data Quality Validation
-
----
+- [Dashboard Files](dashboards/)
+- [Screenshots and Testing Evidence](screenshots/)
 
 ## Project Attribution
 
-Developed and enhanced by **Amaka Blessing Ejibendu** as a professional training-based Data Analysis and Business Intelligence portfolio project.
+This project was developed from a training-based dataset and independently enhanced by Amaka Blessing Ejibendu.
 
-## Professional Links
+My technical contributions include:
+
+- Data quality assessment
+- Data transformation and financial calculations
+- Pivot Table analysis
+- Interactive dashboard development
+- Dynamic KPI implementation
+- Dashboard functionality testing
+- Business insight generation
+- Technical documentation
+
+## Connect With Me
+
+**Amaka Blessing Ejibendu**
+
+Data Analyst | AI Prompt Engineering & Automation Engineer | UI/UX Designer
 
 - [GitHub Profile](https://github.com/amyblessyn)
 - [Professional Portfolio Website](https://amyblessyn.github.io/Amaka-ai-engineering-portfolio/)
 - [AI Engineering Portfolio](https://github.com/amyblessyn/Amaka-ai-engineering-portfolio)
+
+---
+
+**Project Status: Completed**
