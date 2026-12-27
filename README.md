@@ -75,7 +75,7 @@ An interactive Excel-based business intelligence project analysing 113,036 histo
 | Project | Technology | Status |
 |---|---|---|
 | [01 — Rita Sales Performance Analysis](01-rita-sales-analysis/) | Excel | Completed |
-| 02 — Retail Sales and Customer Analysis | SQL | Planned |
+| [02 — RetailIntel SQL](02-sql-retail-analysis/) | MySQL | Completed |
 | 03 — Business Performance Dashboard | Power BI | Planned |
 | 04 — Customer Behaviour Analysis | Python, Pandas | Planned |
 
