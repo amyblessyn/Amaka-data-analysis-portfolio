@@ -4,8 +4,12 @@
 ![Excel](https://img.shields.io/badge/Microsoft-Excel-217346)
 ![MySQL](https://img.shields.io/badge/Database-MySQL-00758F)
 ![Data Analytics](https://img.shields.io/badge/Data-Analytics-blue)
+![Power BI](https://img.shields.io/badge/Microsoft-Power%20BI-F2C811)
+![DAX](https://img.shields.io/badge/DAX-Data%20Analysis-blue)
+![Power Query](https://img.shields.io/badge/Power%20Query-Data%20Transformation-green)
 ![Business Intelligence](https://img.shields.io/badge/Business-Intelligence-orange)
 ![Open to Work](https://img.shields.io/badge/Open%20to-Remote%20Opportunities-brightgreen)
+
 
 ## About Me
 
@@ -29,6 +33,12 @@ This portfolio showcases practical projects demonstrating my ability to solve bu
 - Business Intelligence
 - Analytical Reporting
 - AI and Workflow Automation
+- Microsoft Power BI
+- Power Query
+- Data Analysis Expressions (DAX)
+- Semantic Data Modelling
+- Interactive Business Intelligence Reporting
+- Cross-Platform Data Validation
 
 ## Project Portfolio
 
@@ -36,6 +46,7 @@ This portfolio showcases practical projects demonstrating my ability to solve bu
 |---|---|---|
 | [01 — Rita Sales Enterprise](01-rita-sales-analysis/) | Microsoft Excel | Completed |
 | [02 — RetailIntel SQL](02-sql-retail-analysis/) | MySQL Workbench | Completed |
+| [03 — RetailIntel Power BI](03-power-bi-retail-analysis/) | Power BI, MySQL, DAX | Completed |
 
 ---
 
@@ -103,6 +114,45 @@ A relational database project developed using MySQL Workbench to simulate retail
 - Revenue and profitability analysis
 
 [View Complete RetailIntel SQL Project](02-sql-retail-analysis/)
+
+---
+
+## 03 — RetailIntel Power BI
+
+### Interactive Executive Sales and Business Intelligence Dashboard
+
+An end-to-end business intelligence project integrating MySQL with Microsoft Power BI to analyse retail sales performance across six Nigerian retail locations using synthetic business data.
+
+### Key Results
+
+| Performance Indicator | Result |
+|---|---:|
+| Total Revenue | ₦22,542,760 |
+| Total Cost | ₦14,373,250 |
+| Gross Profit | ₦8,169,510 |
+| Gross Profit Margin | 36.24% |
+| Units Sold | 2,679 |
+| Completed Orders | 850 |
+| SQL and Power BI KPI Validation | 6 out of 6 matched |
+
+### Skills Demonstrated
+
+- MySQL and Power BI integration
+- Power Query data transformation
+- Relational data modelling
+- Calendar dimension development
+- DAX financial measures
+- Interactive KPI cards
+- Dynamic slicers
+- Top N product analysis
+- Cross-platform data validation
+- Executive dashboard development
+
+![RetailIntel Power BI Dashboard](03-power-bi-retail-analysis/screenshots/10-retailintel-executive-sales-dashboard.png)
+
+[View Complete Power BI Project](03-power-bi-retail-analysis/)
+
+[Download Power BI Dashboard](03-power-bi-retail-analysis/dashboards/RetailIntel_PowerBI_Dashboard.pbix)
 
 ---
 
